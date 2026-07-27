@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npm install *)",
+      "Bash(npm view *)",
+      "Bash(node -e ' *)",
+      "Bash(npm audit *)",
+      "Bash(node -e \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\); console.log\\(d.main, d.exports\\)\")",
+      "Bash(node -e \"const c=require\\('./node_modules/eslint-config-next/dist/index.js'\\); console.log\\(Array.isArray\\(c\\) ? 'flat-array' : typeof c\\); console.log\\(JSON.stringify\\(c\\).slice\\(0,300\\)\\)\")",
+      "Bash(node -e \"const c=require\\('./node_modules/eslint-config-next/dist/index.js'\\); console.log\\(Object.keys\\(c\\)\\); console.log\\(Object.keys\\(c.configs||{}\\)\\);\")",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(npx eslint *)",
+      "Bash(npm ls *)",
+      "Read(//c/Users/Wijaya/.claude/plugins/cache/**)",
+      "Read(//f//**)",
+      "Bash(npm run *)",
+      "Bash(disown)",
+      "Bash(timeout 40 bash -c 'until curl -sf http://localhost:3000 >/dev/null; do sleep 1; done')",
+      "Bash(npx --yes playwright --version)",
+      "Bash(mkdir -p \"C:\\\\Users\\\\Wijaya\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\f--randomprojects-portofolio\\\\c907f427-e6b3-4104-9ce3-413eb1a3f959\\\\scratchpad\")",
+      "Bash(npm init *)",
+      "Bash(npx playwright *)",
+      "Bash(node verify.js)",
+      "Bash(node debug-click.js)"
+    ]
+  }
+}

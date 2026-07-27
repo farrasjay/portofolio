@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: `dark:` variants activate under a `.dark` ancestor
+   (toggled by ThemeProvider) instead of only following OS preference. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-paper: #f4f1ea;
+  --color-ink: #111111;
+  --color-accent: #ff3b00;
+  --color-muted: #6b6a65;
+}
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  --color-paper: #16150f;
+  --color-ink: #f2efe6;
+  --color-accent: #ff6a3d;
+  --color-muted: #a6a396;
+  color-scheme: dark;
+}
+
+/*
+ * Defined as plain (unlayered) CSS rather than inside @theme: Tailwind 4.3's
+ * @theme block does not correctly resolve font-family values that nest a
+ * var() reference (e.g. --font-serif: var(--font-instrument-serif), serif),
+ * silently falling back to the system font stack at runtime. Unlayered
+ * rules always win over Tailwind's @layer utilities, so these override the
+ * (broken) generated .font-serif/.font-sans/.font-mono utilities directly.
+ */
+.font-serif {
+  font-family: var(--font-instrument-serif), serif;
+}
+.font-sans {
+  font-family: var(--font-space-grotesk), sans-serif;
+}
+.font-mono {
+  font-family: var(--font-jetbrains), monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+/* Paper-cream editorial grid background, 36px cells */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--color-ink) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-ink) 5%, transparent) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Thin scrollbar for the side rail / mobile list, editorial-flavored */
+.editorial-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink) transparent;
+}
+.editorial-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.editorial-scroll::-webkit-scrollbar-thumb {
+  background-color: var(--color-ink);
+}
+.editorial-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
