@@ -26,14 +26,16 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://farras-portfolio.vercel.app"),
-  title: "Farras Hafizhudin Indra Wijaya — Software Engineer",
+  metadataBase: new URL("https://farrasjay.site"),
+  title: "farrasjay | Portofolio",
   description:
     "Portfolio of Farras Hafizhudin Indra Wijaya, a Computer Science graduate from Universitas Indonesia specializing in full-stack development, cloud infrastructure, and software quality engineering.",
   openGraph: {
-    title: "Farras Hafizhudin Indra Wijaya — Software Engineer",
+    title: "farrasjay | Portofolio",
     description:
       "Full-stack developer & CS graduate — Django, Spring Boot, Flutter, Next.js, cloud & DevOps.",
+    url: "https://farrasjay.site",
+    siteName: "farrasjay | Portofolio",
     type: "website",
   },
 };
