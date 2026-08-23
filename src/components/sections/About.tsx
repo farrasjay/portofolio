@@ -27,11 +27,17 @@ export default function About() {
       </div>
 
       <div className="max-w-4xl space-y-12">
-        <p className="font-serif text-3xl leading-snug sm:text-4xl">
-          Dedicated Computer Science graduate with hands-on experience across
-          a wide range of modern development frameworks — building and
-          deploying production-ready apps with a strong foundation in
-          databases, Git workflows, and CI/CD.
+        <p className="font-serif text-xl leading-relaxed sm:text-2xl">
+          Dedicated computer science fresh graduate student with adequate
+          knowledge in a wide variety of modern development frameworks and
+          technologies. Solid foundation in working with Django, Spring Boot,
+          Flutter, Node, React and Next, enabling the development and
+          reliability of production-ready apps, as well as SQL for database
+          management and querying. Proficient in Git workflows and
+          collaborative development using tickets and pull requests.
+          Well-versed in CI/CD practices for streamlining deployment
+          workflows. Strong dedication within problem-solving cases and
+          abilities.
         </p>
 
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2">
@@ -58,7 +64,7 @@ export default function About() {
                   Bachelor of Computer Science &middot; GPA 3.09 / 4.00
                 </p>
                 <p className="mt-1 font-mono text-sm uppercase tracking-wide text-muted">
-                  Jul 2021 &ndash; Aug 2026
+                  Aug 2026
                 </p>
               </div>
             </div>
