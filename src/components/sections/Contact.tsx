@@ -26,11 +26,11 @@ export default function Contact() {
 
         <div>
           <h2 className="font-serif text-5xl sm:text-6xl">
-            Let&rsquo;s build something.
+            Let&rsquo;s build the next best thing.
           </h2>
           <p className="mt-5 max-w-xl font-sans text-lg text-muted">
-            Open to full-stack, backend, and cloud engineering roles.
-            Graduating August 2026.
+            Open to full-stack, backend, frontend, data engineering, and ux
+            design roles, Graduated August 2026.
           </p>
 
           <dl className="mt-12 grid grid-cols-1 gap-x-8 gap-y-6 font-mono text-base sm:grid-cols-2">

@@ -22,7 +22,7 @@ export type Project = {
 
 /**
  * Real project experience, pulled from the CV. This list is intentionally
- * NOT padded to a fixed count — the helix layout adapts to however many
+ * NOT padded to a fixed count - the helix layout adapts to however many
  * entries exist here (currently 9 => 3 rings of 3), so new projects can
  * just be appended.
  */
@@ -117,7 +117,7 @@ export const PROJECTS: Project[] = [
     client: "Student Game Team",
     role: "Gameplay Programmer / Level Designer",
     description:
-      "A 2.5D gloomy horror game built in Godot Engine with a collaborative team — player movement, interactions, puzzles, and level design, alongside gameplay balancing and debugging.",
+      "A 2.5D gloomy horror game built in Godot Engine with a collaborative team - player movement, interactions, puzzles, and level design, alongside gameplay balancing and debugging.",
     cover: "/images/projects/something-left-to-lose/cover.png",
     gallery: [
       "/images/projects/something-left-to-lose/1.png",

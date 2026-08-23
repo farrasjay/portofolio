@@ -4,7 +4,7 @@
  * external asset/request is needed.
  *
  * OS cursors are static bitmaps outside the page's CSS cascade, so they
- * can't reference our CSS custom properties — the light/dark colors are
+ * can't reference our CSS custom properties - the light/dark colors are
  * mirrored here from globals.css and picked explicitly per theme.
  */
 function rotateCursorSvg(strokeColor: string, backingColor: string): string {
