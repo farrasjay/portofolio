@@ -43,7 +43,7 @@ export default function Hero() {
           </div>
 
           <p className="mt-6 max-w-xl font-sans text-lg text-muted sm:text-xl">
-            Building production-ready apps across web, mobile, and cloud —
+            Building production-ready apps across web, mobile, and cloud -
             from Django and Spring Boot to Next.js and Flutter.
           </p>
         </div>

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "farrasjay | Portofolio",
     description:
-      "Full-stack developer & CS graduate — Django, Spring Boot, Flutter, Next.js, cloud & DevOps.",
+      "Full-stack developer & CS graduate - Django, Spring Boot, Flutter, Next.js, cloud & DevOps.",
     url: "https://farrasjay.site",
     siteName: "farrasjay | Portofolio",
     type: "website",
